@@ -4,15 +4,6 @@
   **Turning Netflix Data into Meaningful Business Insights**
 </p>
 
-<p align="center">
-  ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-  ![Analytics](https://img.shields.io/badge/Business-Analytics-blue?style=for-the-badge)
-  ![Dashboards](https://img.shields.io/badge/Interactive-Dashboards-orange?style=for-the-badge)
-  ![Status](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
-</p>
-
----
-
 ## 📌 Project Overview
 
 What does Netflix's content library reveal about its global presence, audience preferences and content strategy?
